@@ -9,6 +9,7 @@
     "test:smoke": "node server/scripts/smoke-test.mjs"
   },
   "devDependencies": {
-    "concurrently": "^9.1.2"
+    "concurrently": "^9.1.2",
+    "typescript":"^5.0.0"
   }
 }
