@@ -1,0 +1,14 @@
+{
+  "name": "dineout-squad-concierge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dineout Squad Concierge - Multi-person pre-booking coordination prototype for Swiggy Dineout MCP",
+  "scripts": {
+    "dev": "concurrently \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix server run build && npm --prefix client run build",
+    "test:smoke": "node server/scripts/smoke-test.mjs"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
