@@ -44,6 +44,15 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
+app.get('/', (_req, res) => {
+  res.json({
+    name: 'Dineout Squad Concierge API',
+    ok: true,
+    health: '/api/health',
+    frontend: 'http://localhost:5173',
+  });
+});
+
 app.use(
   '/api',
   createApiRouter({

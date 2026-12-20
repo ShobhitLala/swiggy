@@ -61,7 +61,8 @@ npm run dev
 
 - Frontend: `http://localhost:5173`
 - Demo controls URL: `http://localhost:5173/?demo=1` (or click **Demo controls** in the footer)
-- Backend API: `http://localhost:4000/api/health`
+- Backend: `http://localhost:4000` (API links in the response)
+- Backend health: `http://localhost:4000/api/health`
 
 ### 3. Run Happy-Path Smoke Test
 
